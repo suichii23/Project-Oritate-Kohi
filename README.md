@@ -1,2 +1,0 @@
-# Project-Oritate-Kohi
-PBL
